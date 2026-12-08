@@ -1,16 +1,24 @@
-## Hi there 👋
+# aikuwahara
 
-<!--
-**aikuwahara/aikuwahara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M&Aの実務(PMI・カーブアウト・Day1設計・シナジー・PMO)に携わっています。前職では税務(組織再編・国際税務)を担当していました。
+仕事の一部をAIエージェントに任せるための仕組みと道具を作っています。
 
-Here are some ideas to get you started:
+## やっていること
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 領域 | 内容 |
+|---|---|
+| 実務 | M&A関連業務(PMI / Separation / Day1設計 / シナジー / DD横断整理 / PMO)。前職は組織再編・国際税務で、再編案件100件超の経験 |
+| AI | Claude Code・Codex などのAIエージェントに、調べもの・資料づくり・開発を任せる仕組みづくり |
+
+## つくったもの
+
+| リポジトリ | 一言 |
+|---|---|
+| [.github](https://github.com/aikuwahara/.github) | 全リポジトリ共通の開発規約・PRテンプレート・CI。PRのタイトル・ブランチ名・本文を検査する再利用ワークフローを含む |
+
+ほかのリポジトリは、公開の準備ができたものから加えます。
+
+## つくり方
+
+- AIエージェントがブランチを切ってPRを出し、わたしの確認を経てマージします
+- 規約(コミット・ブランチ・PR)はCIで検査しています → [aikuwahara/.github](https://github.com/aikuwahara/.github)
