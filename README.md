@@ -1,24 +1,21 @@
-# aikuwahara
+<picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/intro-dark.gif"><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.png"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/intro-light.gif"><img src="assets/intro-light.png" width="100%" alt="aikuwahara — M&amp;A / AI Agents"></picture>
 
-M&Aの実務(PMI・カーブアウト・Day1設計・シナジー・PMO)に携わっています。前職では税務(組織再編・国際税務)を担当していました。
-仕事の一部をAIエージェントに任せるための仕組みと道具を作っています。
+企業の統合や事業の切り出しなど、M&Aの実務に携わっています。<br>
+調査や資料作成、開発の一部をAIエージェントに任せる仕組みを作っています。
 
-## やっていること
+<a href="https://github.com/aikuwahara/.github"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.png"><img src="assets/project-light.png" width="100%" alt=".github を開く — 開発規約と自動チェック"></picture></a>
 
-| 領域 | 内容 |
-|---|---|
-| 実務 | M&A関連業務(PMI / Separation / Day1設計 / シナジー / DD横断整理 / PMO)。前職は組織再編・国際税務で、再編案件100件超の経験 |
-| AI | Claude Code・Codex などのAIエージェントに、調べもの・資料づくり・開発を任せる仕組みづくり |
+[.github](https://github.com/aikuwahara/.github) で、共通の開発規約とプルリクエスト（PR）の自動チェックを公開しています。
 
-## つくったもの
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.png"><img src="assets/workflow-light.png" width="100%" alt="開発の流れ — AIが提案し、自動検査を経て私が確認"></picture>
 
-| リポジトリ | 一言 |
-|---|---|
-| [.github](https://github.com/aikuwahara/.github) | 全リポジトリ共通の開発規約・PRテンプレート・CI。PRのタイトル・ブランチ名・本文を検査する再利用ワークフローを含む |
+1. Claude CodeやCodexが作業用のブランチを作り、[PRのひな形](https://github.com/aikuwahara/.github/blob/main/pull_request_template.md)に沿って変更を提案します。
+2. [GitHub Actions](https://github.com/aikuwahara/.github/blob/main/.github/workflows/pr-conventions.yml) がPRのタイトル・ブランチ名・本文を検査します。
+3. [開発規約](https://github.com/aikuwahara/.github/blob/main/CONVENTIONS.md)に沿って私が差分を確認した後、変更をマージします。
 
-ほかのリポジトリは、公開の準備ができたものから加えます。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.png"><img src="assets/experience-light.png" width="100%" alt="実務経験 — 前職で携わった組織再編案件は100件超"></picture>
 
-## つくり方
-
-- AIエージェントがブランチを切ってPRを出し、わたしの確認を経てマージします
-- 規約(コミット・ブランチ・PR)はCIで検査しています → [aikuwahara/.github](https://github.com/aikuwahara/.github)
+- **現在の仕事　M&A**<br>
+  買収後の統合（PMI）、事業の切り出し（カーブアウト）、Day 1の設計、シナジーの検討、デューデリジェンス（DD）の横断整理、PMOを担当しています。
+- **前職　税務**<br>
+  組織再編と国際税務を担当し、100件を超える再編案件に携わりました。
